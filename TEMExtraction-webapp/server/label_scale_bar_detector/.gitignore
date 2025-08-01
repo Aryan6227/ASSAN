@@ -1,0 +1,8 @@
+label/
+bar/
+scale/
+Labels_SRCNN/
+Labels_bicubic/
+Scales_SRCNN/
+Scales_bicubic/
+images/
